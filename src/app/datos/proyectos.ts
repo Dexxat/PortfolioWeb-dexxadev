@@ -33,8 +33,8 @@ export const DESTACADOS: ProyectoDestacado[] = [
     datos: ['MapLibre', 'En pausa'],
     link: 'https://github.com/Dexxat/Mapaladar',
     banner: {
-      src: 'img/proyectos/mapaladar-iconos.gif',
-      alt: 'Íconos en pixel art de Mapaladar: taza de café, porción de pizza, sushi y corazón',
+      src: 'img/proyectos/mapaladar.jpg',
+      alt: 'Pantalla de ingreso de Mapaladar, con su logo y los íconos en pixel art',
     },
   },
   {
@@ -70,6 +70,24 @@ export const DESTACADOS: ProyectoDestacado[] = [
 
 /** Tarjetas de "Webs para comercios". */
 export const WEBS: WebComercio[] = [
+  {
+    nombre: 'Cosmo, café y arte',
+    lugar: 'Bella Vista',
+    descripcion:
+      'Café de especialidad con menú, pedidos por WhatsApp y agenda de talleres y eventos.',
+    url: 'https://dexxat.github.io/Cosmo-cafeyarte-web/',
+    captura: 'img/webs/cosmo.jpg',
+    alt: 'Captura de la web de Cosmo, café y arte',
+  },
+  {
+    nombre: 'Masuma International',
+    lugar: 'Argentina · en desarrollo',
+    descripcion:
+      'Repuestos aeronáuticos. Catálogo, carrito, pagos y panel de administración. Propuesta en desarrollo.',
+    url: 'https://dexxat.github.io/Proyecto-Masuma-Web/',
+    captura: 'img/webs/masuma.jpg',
+    alt: 'Captura de la web de Masuma International',
+  },
   {
     nombre: 'Tromb Producciones',
     lugar: 'Bella Vista',
@@ -153,6 +171,10 @@ export const DESCRIPCIONES_REPOS: Record<string, string> = {
   'Proyecto-Web-Gordough-Pizza': 'Landing de GorDough, pizza estilo Nueva York en La Plata.',
   'LegDayS-app':
     'App para la entrenadora de LegDay y sus alumnas: rutinas, dietas, agenda, cuotas, PDF y avisos por WhatsApp. Next.js con Supabase.',
+  'Cosmo-cafeyarte-web':
+    'Web de Cosmo, café y arte en Bella Vista: menú, pedidos por WhatsApp y agenda de talleres y eventos. Hecha en Angular.',
+  'Proyecto-Masuma-Web':
+    'Propuesta de sitio para Masuma International, repuestos aeronáuticos: catálogo, carrito, pagos y panel de administración. En desarrollo.',
   'TROMB-EVENTOS-WEB':
     'Landing de Tromb Producciones, productora de shows y eventos en Bella Vista, con galería y pedidos por WhatsApp.',
 };
